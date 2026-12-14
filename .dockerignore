@@ -1,6 +1,10 @@
-*
-!site/
-site/*
-!site/index.html
-!site/ui3/
-!site/ui3/**
+node_modules
+.svelte-kit
+build
+.env*
+!.env.example
+*.log
+*.pem
+*.key
+.git
+.env*

@@ -14,3 +14,6 @@ site/data2.js
 site/smoke-*.html
 *.bak
 test.cjs
+
+.svelte-kit/
+build/

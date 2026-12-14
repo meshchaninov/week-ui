@@ -1,0 +1,188 @@
+@import "tailwindcss";
+@import "@skeletonlabs/skeleton";
+@import "@skeletonlabs/skeleton/themes/cerberus";
+@source '../node_modules/@skeletonlabs/skeleton-svelte/dist';
+body {
+  background: #f4f6ef;
+  color: #1d342d;
+  font: 16px/1.5 system-ui;
+  min-height: 100vh;
+}
+main {
+  max-width: 1080px;
+  margin: auto;
+  padding: 0 4% 60px;
+}
+header,
+.row,
+footer,
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 14px 0;
+}
+header b {
+  font-size: 23px;
+  letter-spacing: -1px;
+}
+.actions {
+  justify-content: flex-start;
+}
+small {
+  display: block;
+  color: #527065;
+  font-size: 14px;
+}
+h1,
+h2 {
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  margin: 18px 0;
+}
+h1 {
+  font-size: clamp(26px, 4vw, 38px);
+}
+h2 {
+  font-size: 23px;
+}
+.wizard {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+}
+aside button {
+  width: 100%;
+  text-align: left;
+}
+.current {
+  font-weight: bold;
+  color: #165c42;
+  opacity: 1 !important;
+}
+.card {
+  background: white;
+  border: 1px solid #dfe7db;
+  border-radius: 22px;
+}
+.panel {
+  padding: clamp(16px, 3vw, 36px);
+  max-width: 760px;
+  margin: auto;
+}
+.panel.row {
+  max-width: none;
+}
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
+  gap: 10px;
+  margin: 20px 0;
+}
+.meals {
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+}
+button,
+button.btn {
+  cursor: pointer;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  white-space: normal;
+  display: inline-block;
+  font-weight: 550;
+}
+.tiles button,
+.actions button {
+  background: #f3f6f1;
+  border: 1px solid transparent;
+}
+.tiles button[aria-pressed="true"],
+button[aria-pressed="true"],
+button:hover:not(:disabled) {
+  background: #def4d8;
+  border-color: #579474;
+}
+button.primary,
+button.primary:hover:not(:disabled) {
+  background: #185c43;
+  color: white;
+  margin-left: auto;
+  padding-inline: 26px;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.card .dish {
+  background: white;
+  text-align: left;
+  width: 100%;
+  display: grid;
+  gap: 10px;
+  padding: 20px;
+}
+.dish b {
+  font-size: 20px;
+}
+.row span,
+.row div:first-child {
+  flex: 1;
+}
+.row + .row {
+  border-top: 1px solid #e9eee6;
+}
+.bought {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+input:not([type="checkbox"]),
+select,
+progress {
+  width: 100%;
+  margin: 12px 0;
+  accent-color: #227e54;
+}
+progress {
+  height: 7px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+p {
+  margin: 12px 0;
+}
+footer {
+  position: sticky;
+  bottom: 0;
+  background: white;
+}
+@media (max-width: 760px) {
+  aside {
+    display: none;
+  }
+  .wizard {
+    display: block;
+  }
+  .tiles:not(.meals) {
+    grid-template-columns: 1fr 1fr;
+  }
+  .tiles button {
+    padding: 8px;
+    font-size: 14px;
+  }
+  .row {
+    gap: 8px;
+  }
+  .panel.row {
+    display: block;
+  }
+  footer {
+    gap: 0;
+  }
+  .row span {
+    min-width: 100px;
+  }
+}

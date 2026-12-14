@@ -1,0 +1,30 @@
+{
+  "name": "week-ui",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "start": "node migrate.js && node build",
+    "check": "svelte-kit sync && svelte-check",
+    "test": "node --test planner.test.js",
+    "migrate": "node migrate.js"
+  },
+  "dependencies": {
+    "postgres": "3.4.7"
+  },
+  "devDependencies": {
+    "@skeletonlabs/skeleton": "4",
+    "@skeletonlabs/skeleton-svelte": "4",
+    "@sveltejs/adapter-node": "5",
+    "@sveltejs/kit": "2",
+    "@sveltejs/vite-plugin-svelte": "6",
+    "@tailwindcss/vite": "4",
+    "playwright-core": "^1.66.0",
+    "svelte": "5",
+    "svelte-check": "4",
+    "tailwindcss": "4",
+    "typescript": "5",
+    "vite": "7"
+  }
+}
