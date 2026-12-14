@@ -1,0 +1,3 @@
+const btn=(v,act,on=false,cl='')=>`<button class="${cl} ${on?'on':''}" onclick="${act}">${v}</button>`,header=(act='go(s.page-1)')=>`<header>${btn(act?'‹':'',act)}<b>Лёгкость</b>${btn(s.plan?'♡':'',s.plan?'favorites()':'')}</header>`,foot=(v,act,ok=true)=>`<footer><button class=next ${ok?'':'disabled'} onclick="${act}">${v}</button></footer>`,grid=(key,items,cl='')=>`<div class="grid ${cl}">${items.map((v,i)=>{let [a,b,c]=v.split('|');return btn(`<span class=symbol>${a}</span>${b}${c?`<small>${c}</small>`:''}`,key==='diet'?`s.diet=${i};render()`:`flip('${key}',${i});render()`,key==='diet'?s.diet===i:s[key].includes(i))}).join('')}</div>`;
+function go(i){cat=0;query='';s.page=i;render();scrollTo(0,0)}
+

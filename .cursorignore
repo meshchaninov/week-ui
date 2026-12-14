@@ -1,0 +1,15 @@
+.env*
+*.pem
+*.key
+*.log
+node_modules/
+coverage/
+dist/
+original/
+report.txt
+build.py
+publish.sh
+site/app2.js
+site/data2.js
+site/smoke-*.html
+*.bak

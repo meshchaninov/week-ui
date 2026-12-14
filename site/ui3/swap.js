@@ -1,0 +1,2 @@
+function swap(i){let a=pool(slots()[i][1]).filter(r=>r.id!==s.plan[i]&&sum(s.plan.map((v,j)=>j===i?r.id:v))<=s.b);m.innerHTML=header('week()')+'<h1>Заменить блюдо</h1>'+(a.map(r=>btn(`${r.icon} ${r.title}<small>${r.time} мин · неделя ≈ ${money(sum(s.plan.map((v,j)=>j===i?r.id:v)))}</small>`,`s.plan[${i}]=${r.id};s.done=[];week()`,false,'wide')).join('')||'Нет подходящей замены в рамках бюджета.');scrollTo(0,0)}
+
